@@ -1,8 +1,8 @@
-name: Scrape Women CAT2 – 3 group(s)
+name: Women CAT2 – 3 group(s)
 
 on:
   schedule:
-    - cron: '30 0 * * *'  # Staggered daily run
+    - cron: '0 11 * * *'  # Staggered daily run at 11:00 AM UTC (7:00 AM EST)
   workflow_dispatch:
 
 jobs:
